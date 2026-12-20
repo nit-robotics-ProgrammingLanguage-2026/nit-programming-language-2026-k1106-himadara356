@@ -26,7 +26,7 @@ int main(void)
         {
             if(s.no == input)
             {
-              printf("%.1lf" ,s.d1);
+              printf("%.2lf" ,s.d1);
                 return 0;
             }
            
