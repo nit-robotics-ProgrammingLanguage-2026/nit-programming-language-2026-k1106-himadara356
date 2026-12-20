@@ -26,15 +26,16 @@ int main(void)
         {
             if(s.no == input)
             {
-              printf("%.2lf" ,s.b2);
+              printf("%.1lf" ,s.b2);
                 return 0;
             }
-            else
+           
+        }
+            if(s.no != input)
             {
                printf("NG");
                 return 0;
             }
-        }
     fclose(fp);
     return 0;
 }
