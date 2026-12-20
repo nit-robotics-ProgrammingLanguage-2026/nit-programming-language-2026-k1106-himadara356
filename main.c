@@ -2,10 +2,10 @@
 
 struct data {
     int no;
-    int b1;
-    int b2;
+    double b1;
+    double b2;
     float fp;
-}
+};
 int main(void)
 {
     int input;
@@ -24,9 +24,15 @@ int main(void)
     }
     while (fscanf(fp, "%d %.2f %.2f",&s.no,&s.b1,&s.b2)== 3)
         {
-            if(s.no = input)
+            if(s.no == input)
             {
-              sprintf(fp "%.2" ,b2);
+              printf("%.2" ,s.b2);
+                return 0;
+            }
+            else
+            {
+               printf("NG");
+                return 0;
             }
         }
 
