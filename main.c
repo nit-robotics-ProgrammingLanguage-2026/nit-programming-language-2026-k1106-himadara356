@@ -16,7 +16,7 @@ int main(void)
     double n;
     int num;
      struct data s;
-    fp =fopen("C:\\data\\sample.csv","r");
+    fp =fopen("sample.csv","r");
     if(fp == NULL)
     {
         printf("NG");
