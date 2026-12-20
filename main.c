@@ -2,8 +2,8 @@
 
 struct data {
     int no;
-    double b1;
-    double b2;
+    double d1;
+    double d2;
     float fp;
 };
 int main(void)
@@ -22,11 +22,11 @@ int main(void)
         printf("NG");
         return 0;
     }
-    while (fscanf(fp, "%d,%lf,%lf",&s.no,&s.b1,&s.b2)== 3)
+    while (fscanf(fp, "%d,%lf,%lf",&s.no,&s.d1,&s.d2)== 3)
         {
             if(s.no == input)
             {
-              printf("%.1lf" ,s.b2);
+              printf("%.1lf" ,s.d1);
                 return 0;
             }
            
