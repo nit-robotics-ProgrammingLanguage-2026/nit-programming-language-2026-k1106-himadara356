@@ -22,11 +22,11 @@ int main(void)
         printf("NG");
         return 0;
     }
-    while (fscanf(fp, "%d %f %f",&s.no,&s.b1,&s.b2)== 3)
+    while (fscanf(fp, "%d %lf %lf",&s.no,&s.b1,&s.b2)== 3)
         {
             if(s.no == input)
             {
-              printf("%.2f" ,s.b2);
+              printf("%.2lf" ,s.b2);
                 return 0;
             }
             else
