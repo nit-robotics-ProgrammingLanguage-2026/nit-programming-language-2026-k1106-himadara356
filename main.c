@@ -5,6 +5,7 @@ struct data {
     int b1;
     int b2;
     float fp;
+}
 int main(void)
 {
     int input;
