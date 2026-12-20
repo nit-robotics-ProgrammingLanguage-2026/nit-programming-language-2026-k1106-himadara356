@@ -35,6 +35,6 @@ int main(void)
                 return 0;
             }
         }
-
+    fclose(fp);
     return 0;
 }
