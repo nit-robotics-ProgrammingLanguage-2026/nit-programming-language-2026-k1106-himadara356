@@ -1,11 +1,33 @@
 #include <stdio.h>
 
+struct data {
+    int no;
+    int b1;
+    int b2;
+    float fp;
 int main(void)
 {
     int input;
     if (scanf("%d", &input) != 1) return 0;
 
     /* TODO: sample.csv を開き、input と一致する行の d1 を %.2f で出力 (無ければ NG) */
+    FILE*fp;
+    double n;
+    int num;
+     struct data s;
+    fp =fopen("C:\\data\\sample.csv","r");
+    if(fp == NULL)
+    {
+        printf("NG");
+        return 0;
+    }
+    while (fscanf(fp, "%d %.2f %.2f",&s.no,&s.b1,&s.b2)== 3)
+        {
+            if(s.no = input)
+            {
+              sprintf(fp "%.2" ,b2);
+            }
+        }
 
     return 0;
 }
